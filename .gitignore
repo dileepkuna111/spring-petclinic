@@ -46,3 +46,8 @@ out/
 _site/
 *.css
 !petclinic.css
+###trivy###
+/trivy-report.json
+/target/
+
+
